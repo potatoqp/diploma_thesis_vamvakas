@@ -115,7 +115,7 @@ ollama pull llama3.1
 
 # Pipeline Execution
 
-## 1. Generate Draft Questions
+## 1. Generate Draft Questions From Given Dataset
 
 ```bash
 python scripts/gen_questions_ollama.py \
@@ -146,7 +146,7 @@ python scripts/ground_questions.py \
   --maxctx 5
 ```
 
-## 4. Prune Weak or Hallucinated Answers
+## 4. Prune Long Answers
 
 ```bash
 python scripts/prune_answers.py \
@@ -157,7 +157,7 @@ python scripts/prune_answers.py \
   --checkpoint 10
 ```
 
-## 5. Salvage Recoverable Questions
+## 5. Salvage Recoverable Questions (which previous steps might have missed)
 
 ```bash
 python scripts/salvage_unanswerablev4.py \
