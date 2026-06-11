@@ -39,6 +39,8 @@ The pipeline:
 5. Attempts to salvage partially valid questions
 6. Produces a final verified dataset of grounded Q/A pairs
 
+Something imporant to note, is that the dataset used to generate the questions is of a common theme (medical data). The BM25 retrieval searches for relevant passages in all of the data and not only the passage used to generate the draft question. This ensures that a broader knowledge base is used to answer a question.
+
 The project also includes an interactive quiz application where users can answer generated questions.
 
 User answers are evaluated using similarity-based metrics against the verified model-generated answers.
